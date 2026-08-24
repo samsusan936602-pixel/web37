@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fixcraft.com/sitemap.xml
+|/arg_value|>
